@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Conseil Pharmaceutique</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            background: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 5px;
+            color: #34495e;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        select:focus {
+            border-color: #2980b9;
+            outline: none;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #2980b9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #1c5980;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Conseil Pharmaceutique</h1>
+        <form method="post">
+            <label>Maladie :</label>
+            <input type="text" name="maladie" required>
+
+            <label>Âge :</label>
+            <input type="number" name="age" required>
+
+            <!-- <label>Grossesse ?</label>
+            <select name="grossesse">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Allergie paracétamol ?</label>
+            <select name="allergie_paracetamol">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Allergie ibuprofène ?</label>
+            <select name="allergie_ibuprofene">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Allergie pénicilline ?</label>
+            <select name="allergie_penicilline">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Insuffisance rénale sévère ?</label>
+            <select name="insuffisance_renale">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Ulcère gastro-duodénal ?</label>
+            <select name="ulcere">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Maladie hépatique sévère ?</label>
+            <select name="maladie_hepatique">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Hypertension ?</label>
+            <select name="hypertension">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Asthme ?</label>
+            <select name="asthme">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select>
+
+            <label>Toux grasse ?</label>
+            <select name="toux_grasse">
+                <option value="n">Non</option>
+                <option value="o">Oui</option>
+            </select> -->
+
+            <button type="submit">Obtenir un conseil</button>
+        </form>
+    </div>
+</body>
+</html>

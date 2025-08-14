@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Résultat Pharmaceutique</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+        }
+        p {
+            line-height: 1.6;
+        }
+        strong {
+            color: #555;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #007bff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Résultat pour : {{ maladie }}</h1>
+        <p><strong>Médicament principal :</strong> {{ result.medicament }}</p>
+        <p><strong>Alternatives :</strong> {{ result.alternatives }}</p>
+        <p><strong>Contre-indications :</strong> {{ result.contre }}</p>
+        <p><strong>Effets secondaires :</strong> {{ result.effets }}</p>
+        <p><strong>Recommandé pour :</strong> {{ result.reco }}</p>
+        <a href="/pharma">← Revenir</a>
+    </div>
+</body>
+</html>
